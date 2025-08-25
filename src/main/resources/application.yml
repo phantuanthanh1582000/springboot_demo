@@ -1,0 +1,20 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /demo
+
+spring:
+  application:
+    name: demo
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/identity_service
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  signerKey: "rqvj/HxweDK/HDoUQtnsyneWvo6QA3goDYDdkGF9YirkAHDlPx3YP1iqyW3Coe2n"
